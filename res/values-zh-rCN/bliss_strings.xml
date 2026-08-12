@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2014-2023 BlissRoms Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- AOD QS tile -->
+    <string name="quick_settings_aod_label">息屏显示</string>
+    <string name="quick_settings_aod_on_charge_label">充电时显示 AOD</string>
+    <string name="quick_settings_aod_off_label">AOD 已关闭</string>
+    <string name="quick_settings_aod_off_powersave_label">AOD 已关闭\n省电模式</string>
+
+    <!-- Caffeine QS tile -->
+    <string name="quick_settings_caffeine_label">Caffeine</string>
+    <string name="accessibility_quick_settings_caffeine_off">Caffeine 已关闭。</string>
+    <string name="accessibility_quick_settings_caffeine_on">Caffeine 已开启。</string>
+
+    <!-- Heads up QS tile -->
+    <string name="quick_settings_heads_up_label">悬浮通知</string>
+    <string name="accessibility_quick_settings_heads_up_off">悬浮通知已关闭。</string>
+    <string name="accessibility_quick_settings_heads_up_on">悬浮通知已开启。</string>
+
+    <!-- PowerShare QS tile -->
+    <string name="quick_settings_powershare_label">电池共享</string>
+    <string name="quick_settings_powershare_enabled_label">电池共享已启用</string>
+
+    <!-- Sync QS tile -->
+    <string name="quick_settings_sync_label">同步</string>
+    <string name="accessibility_quick_settings_sync_off">同步已关闭。</string>
+    <string name="accessibility_quick_settings_sync_on">同步已开启。</string>
+
+    <!-- USB tethering QS tile -->
+    <string name="quick_settings_usb_tether_label">USB 网络共享</string>
+
+    <!-- Sound QS Tile -->
+    <string name="quick_settings_sound_label">声音</string>
+    <string name="quick_settings_sound_ring">响铃</string>
+    <string name="quick_settings_sound_vibrate">振动</string>
+    <string name="quick_settings_sound_mute">静音</string>
+
+    <!-- Refresh Rate Tile -->
+    <string name="refresh_rate_tile_label">刷新率</string>
+    <string name="auto_mode_label">自动</string>
+
+    <!-- Volume panel QS tile -->
+    <string name="quick_settings_volume_panel_label">音量面板</string>
+
+    <!-- Ambient display QS tile -->
+    <string name="quick_settings_ambient_display_label">息屏显示</string>
+    <string name="accessibility_quick_settings_ambient_display_off">息屏显示已关闭。</string>
+    <string name="accessibility_quick_settings_ambient_display_on">息屏显示已开启。</string>
+
+    <!-- Reader mode QS tile -->
+    <string name="quick_settings_reading_mode">阅读模式</string>
+    <string name="accessibility_quick_settings_reading_mode_on">阅读模式已开启。</string>
+    <string name="accessibility_quick_settings_reading_mode_off">阅读模式已关闭。</string>
+</resources>
